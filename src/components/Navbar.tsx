@@ -25,6 +25,7 @@ export const Navbar: React.FC<NavbarProps> = ({
     { id: 'atracoes', label: 'Pontos Turísticos' },
     { id: 'historia', label: 'História' },
     { id: 'cultura', label: 'Cultura & Memória' },
+    { id: 'gente', label: 'Gente que Faz' },
     { id: 'roteiros', label: 'Roteiros' },
     { id: 'mapa', label: 'Mapa Turístico' },
     { id: 'sobre', label: 'Sobre o Projeto' },
@@ -80,7 +81,7 @@ export const Navbar: React.FC<NavbarProps> = ({
         </button>
 
         {/* Zone 2: Single line text links */}
-        <nav className="hidden lg:flex items-center gap-7 text-sm font-medium text-stone-600">
+        <nav className="hidden lg:flex items-center gap-4 xl:gap-6 text-sm font-medium text-stone-600">
           {navLinks.map((link) => {
             const isActive = activeTab === link.id;
             return (

@@ -13,6 +13,7 @@ import { HistorySection } from './components/HistorySection';
 import { InteractiveMapSection } from './components/InteractiveMapSection';
 import { TouristRoutesSection } from './components/TouristRoutesSection';
 import { CultureSection } from './components/CultureSection';
+import { PeopleOfNisiaSection } from './components/PeopleOfNisiaSection';
 import { AboutProjectSection } from './components/AboutProjectSection';
 import { Footer } from './components/Footer';
 
@@ -101,6 +102,7 @@ export default function App() {
               onSelectAttraction={(attr) => setSelectedAttraction(attr)}
             />
             <CultureSection />
+            <PeopleOfNisiaSection />
             <TouristRoutesSection
               onSelectAttractionById={handleSelectAttractionById}
             />
@@ -119,6 +121,8 @@ export default function App() {
         {activeTab === 'historia' && <HistorySection />}
 
         {activeTab === 'cultura' && <CultureSection />}
+
+        {activeTab === 'gente' && <PeopleOfNisiaSection />}
 
         {activeTab === 'roteiros' && (
           <TouristRoutesSection
